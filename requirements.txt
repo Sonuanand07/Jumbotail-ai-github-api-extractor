@@ -1,0 +1,8 @@
+# GitHub API Extractor Dependencies
+requests>=2.31.0
+GitPython>=3.1.40
+jsonschema>=4.20.0
+PyYAML>=6.0.1
+colorama>=0.4.6
+tqdm>=4.66.1
+

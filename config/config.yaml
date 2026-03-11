@@ -1,0 +1,59 @@
+# GitHub API Extractor Configuration
+
+github:
+  # Optional: GitHub Personal Access Token for private repos
+  token: ""
+  # Default branch to checkout
+  default_branch: "master"
+  
+extraction:
+  # File patterns to search for API routes
+  route_patterns:
+    - "*.js"
+    - "*.ts"
+    - "*.jsx"
+    - "*.tsx"
+    
+  # Directories to exclude from scanning
+  exclude_dirs:
+    - "node_modules"
+    - ".git"
+    - "dist"
+    - "build"
+    - "coverage"
+    - "__pycache__"
+    
+  # Keywords to identify route definitions
+  route_keywords:
+    - "app.get"
+    - "app.post"
+    - "app.put"
+    - "app.delete"
+    - "app.patch"
+    - "router.get"
+    - "router.post"
+    - "router.put"
+    - "router.delete"
+    - "router.patch"
+    - "router.use"
+    - "@Get"
+    - "@Post"
+    - "@Put"
+    - "@Delete"
+    - "@Patch"
+    - "Router()"
+
+output:
+  # Output format: json, yaml, openapi
+  format: "json"
+  # Output directory
+  directory: "output"
+  # Include statistics
+  include_stats: true
+
+clone:
+  # Clone directory name
+  repo_dir: "juice-shop-repo"
+  # Shallow clone (faster)
+  shallow: true
+
